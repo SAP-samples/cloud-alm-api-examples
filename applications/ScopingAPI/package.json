@@ -7,10 +7,6 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.tools.sap/D033027/ScopingAPI.git"
-  },
   "dependencies": {
     "axios": "^0.27.2",
     "axios-oauth-client": "^1.5.0",
